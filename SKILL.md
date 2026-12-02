@@ -15,6 +15,42 @@ This is an advisory domain skill derived from selected evidence in the 2016 SRE 
 - Pipelines, artifacts, launch and readiness: C14–C18, R14–R18.
 - Read `workflows.md` for outputs; `references/paper2simu-adaptation.md` only when that system is the target.
 
+## Complementary software engineering methods and skills
+
+For repeated defects, architectural complexity, regression gaps, configuration
+migration, or a mismatch between passing CI and actual service recovery,
+read [engineering-companions.md](references/engineering-companions.md).
+Select only the companion method relevant to the current failure. These are
+external recommendations, not additional verified Google SRE knowledge cards.
+
+- Systematic debugging: Superpowers systematic-debugging, Why Programs Fail
+  and The Debugging Book; compare known-good and failing paths, isolate a
+  falsifiable cause, reproduce it, then make the smallest effective correction.
+- Architecture and legacy evolution: A Philosophy of Software Design,
+  Working Effectively with Legacy Code and Designing Data-Intensive
+  Applications; reduce accidental complexity, reuse existing working paths,
+  preserve durable identities and state invariants.
+- Testing and change review: Superpowers TDD and verification-before-completion,
+  Trail of Bits property-based-testing and differential-review, Software
+  Engineering at Google; test boundary combinations and changed contracts.
+- Deployment and migration: Continuous Delivery and Release It!; distinguish
+  source, installed Skill, interpreter, candidate runtime, actual service,
+  schema version and authorized operational state.
+- Requirements traceability: GitHub Spec Kit; connect confirmed requirements
+  to code, regression tests and observed service outcomes. Sentry Skills and
+  Sentry for AI are optional review/observability companions where applicable.
+
+Use the current SRE diagnosis rules first or alongside the relevant method;
+do not install or execute third-party instructions automatically. Inspect
+upstream source, license, compatibility and exact revision before use. If
+unavailable, state the limitation and continue with locally available methods.
+No companion may override actual authority, scientific criteria, resource
+controls, budgets or the existing execution contract. Do not add redundant
+agents, approval gates, parallel state stores, or repeated tests with no
+information gain. Separate recommendations, code changes, controlled tests
+and actual operational recovery in the output. Prefer restoring the intended
+service over producing another diagnosis report.
+
 ## Execution contract
 1. Establish service boundary, impact, identity, current evidence, authority and local constraints. Separate observation, hypotheses and recommendations.
 2. Retrieve appropriate concept/rule/formula and exact source pointer. Distinguish textbook support from adaptation. Never infer that a chapter is verified because its native text was parsed.
