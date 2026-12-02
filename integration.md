@@ -5,3 +5,12 @@ Standalone domain-skill mode, based on textbook2skill main SKILL.md metadata 0.3
 ## Optional engineering companions
 
 Route recurring debugging, architecture, regression and deployment problems through [the companion roadmap](references/engineering-companions.md). Invoke only relevant, separately available and reviewed tools. Record exact source revisions and actual evidence; the SRE authority and validation boundaries remain unchanged.
+
+## Whole-program audit invocation (0.2.0)
+
+Copy the complete current Skill directory into its configured host location.
+Read [full-stack audit](references/full-stack-audit.md), then use the
+[invocation template](prompts/full-stack-audit.md) with an actual target
+repository and evidence. Check the loaded Skill revision. External
+companions are optional, separately reviewed methods, not dependencies.
+Existing card schemas and source verification rules are unchanged.

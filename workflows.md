@@ -13,3 +13,16 @@ Input: error class, resource state, retry owner and counters, absolute deadline,
 Input: revision, build and test results, dependency map, change blast radius, restoration evidence, rollback, ownership, local acceptance gates. Output: readiness gaps, staged plan, stop conditions, validation evidence and suggested decision. No production mutation. Use only authorized isolated fault tests.
 
 All workflows are original advisory applications; no independent field validation.
+
+## Full-stack audit (AUD01–AUD08)
+
+Input: target ref, real deployed identity, last known good and failing
+operation, invariants, incident evidence and authorized work scope.
+Trigger on repeated failures, passing CI without real recovery, migration
+regressions or explicit full-audit request. Follow
+[the eight-part audit](references/full-stack-audit.md); compare real
+execution paths, establish a minimal reproducer, review dependencies and
+test effectiveness, repair confirmed defects within scope and verify.
+Output: [audit record](references/audit-record-template.md), findings with
+source locations, actual before/after tests, unresolved external conditions,
+review/field status and smallest next action. No automatic deployment.

@@ -1,8 +1,8 @@
 ---
 name: sre-reliability-engineering
-description: Advise on software service reliability, observability, incident diagnosis, bounded retries, scheduling recovery, data integrity, and production readiness using a source-indexed Google SRE knowledge pack. Use for reliability reviews and simulated incident analysis, not automatic production mutations.
+description: Advise on software service reliability, observability, incident diagnosis, bounded retries, scheduling recovery, data integrity, and production readiness using a source-indexed Google SRE knowledge pack. Use for reliability reviews, full-stack software audits, systematic debugging, regression localization, architecture and test-effectiveness reviews; not automatic production mutations.
 metadata:
-  version: '0.1.0'
+  version: '0.2.0'
 ---
 # SRE Reliability Engineering
 
@@ -50,6 +50,24 @@ agents, approval gates, parallel state stores, or repeated tests with no
 information gain. Separate recommendations, code changes, controlled tests
 and actual operational recovery in the output. Prefer restoring the intended
 service over producing another diagnosis report.
+
+## Full-stack software audit and recovery (AUD01–AUD08)
+
+When repeated fixes fail, CI is green but live work is blocked, a migration
+regresses known-good behavior, or a whole-program audit is requested, load
+[full-stack audit](references/full-stack-audit.md) and
+[audit record](references/audit-record-template.md). Run the applicable
+AUD01–AUD08 workflow: history/bisection, differential review, architecture
+and dependency review, known-good versus failing path, minimal reproducer,
+property/stateful tests, mutation/test-effectiveness review, minimal
+remediation and independent verification. Prefer actual service recovery
+over additional diagnostics. Three unsuccessful causal fixes trigger
+architecture reassessment rather than another blind patch. Use temporary
+read-only reviewers when actually available; one authorized integrator
+owns changes. Separate code defects from external prerequisites and
+legitimate constraints. A full audit does not grant production authority.
+The [invocation template](prompts/full-stack-audit.md) is reusable across
+repositories. Existing SRE cards remain candidate source-indexed advice.
 
 ## Execution contract
 1. Establish service boundary, impact, identity, current evidence, authority and local constraints. Separate observation, hypotheses and recommendations.

@@ -14,3 +14,13 @@ OK
 ```
 
 No raw textbook content or images in deliverable. No repository changes or version bump to the converter. The domain skill is a first-pass candidate, not fully verified textbook ingestion. Source pointers must be rechecked before reliance.
+
+## 0.2.0 workflow-only extension
+
+The original report above applies to the unchanged textbook pack.
+AUD01–AUD08 adds an original advisory workflow, reusable invocation and
+record templates, companion references and twelve authored audit scenarios.
+No new textbook ingestion or source-card verification, external companion
+installation, independent review, mutation campaign, target repository
+audit or field recovery is claimed. Scenario exercises remain NOT_RUN.
+The prior arithmetic results are historical, not a rerun for this revision.

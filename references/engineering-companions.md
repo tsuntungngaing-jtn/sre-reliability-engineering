@@ -82,3 +82,15 @@ machine. Unknown evidence remains unknown. Continue independent authorized
 work where possible, isolate genuinely blocked operations. This roadmap does
 not repair or deploy Paper2Simu, grant resource access, or validate any native
 solver.
+
+## AUD01–AUD08 operational integration (0.2.0)
+
+For a full-system review use [full-stack audit](full-stack-audit.md) rather
+than invoking every companion automatically. Additional recommended
+methods: Git bisect (history), delta debugging (minimal reproducer),
+Import Linter/Pyright (architecture/static review), Hypothesis stateful
+testing and mutmut (test effectiveness). Trail of Bits code-improvement
+and code-relationship methods are candidates subject to exact upstream
+path/revision/availability checks. The audit reference records source
+links, scope, outputs and validation boundaries. No external installation
+or independent tool validation is claimed.
