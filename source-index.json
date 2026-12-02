@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "id": "SRE2016",
+      "title": "Site Reliability Engineering: How Google Runs Production Systems",
+      "edition": "First edition, April 2016; O’Reilly; ISBN 9781491929124",
+      "locator": "User-provided PDF; printed Arabic p = physical PDF p - 26, verified against selected chapter pages; official reading entry https://sre.google/sre-book/table-of-contents/ (not fetched)",
+      "sha256": "d17e1c4f40160aa65bc5a829262623e750b639facc5af2db143fce5f85d10406",
+      "access": "Local uploaded PDF, 550 physical pages; native text extracted for inventory; original not included",
+      "rights": "Copyright 2016 Google, Inc.; original paraphrases and independent examples only; no raw text, figures or source PDF redistributed"
+    }
+  ]
+}

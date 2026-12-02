@@ -1,0 +1,220 @@
+{
+  "sections": [
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 1: SRE model; printed 3–12; physical 29–38",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 2: Google environment; printed 13–24; physical 39–50",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 3: Risk; printed 25–36; physical 51–62",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 3, printed pp. 26, 27, 34, 35; physical PDF pp. 52, 53, 60, 61; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 4: Service objectives; printed 37–48; physical 63–74",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 4, printed pp. 38, 39, 40, 43; physical PDF pp. 64, 65, 66, 69; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 5: Toil; printed 49–54; physical 75–80",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 5, printed pp. 50; physical PDF pp. 76; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 6: Monitoring; printed 55–66; physical 81–92",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 6, printed pp. 59, 60; physical PDF pp. 85, 86; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 7: Automation; printed 67–86; physical 93–112",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 8: Release; printed 87–96; physical 113–122",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 8, printed pp. 90; physical PDF pp. 116; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 9: Simplicity; printed 97–106; physical 123–132",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 10: Alerting; printed 107–124; physical 133–150",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 11: On-call; printed 125–132; physical 151–158",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 12: Troubleshooting; printed 133–150; physical 159–176",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 12, printed pp. 134, 135; physical PDF pp. 160, 161; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 13: Emergency; printed 151–160; physical 177–186",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 14: Incident; printed 161–168; physical 187–194",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 14, printed pp. 163, 164; physical PDF pp. 189, 190; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 15: Postmortem; printed 169–176; physical 195–202",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 15, printed pp. 169, 170; physical PDF pp. 195, 196; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 16: Outage tracking; printed 177–182; physical 203–208",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 17: Testing; printed 183–204; physical 209–230",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 17, printed pp. 185, 186; physical PDF pp. 211, 212; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 18: Software engineering; printed 205–222; physical 231–248",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 19: Frontend balancing; printed 223–230; physical 249–256",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 20: Datacenter balancing; printed 231–246; physical 257–272",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 21: Overload; printed 247–258; physical 273–284",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 21, printed pp. 248; physical PDF pp. 274; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 22: Cascades; printed 259–284; physical 285–310",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 22, printed pp. 265, 270, 271; physical PDF pp. 291, 296, 297; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 23: Consensus; printed 285–314; physical 311–340",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 23, printed pp. 288, 289; physical PDF pp. 314, 315; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 24: Scheduling; printed 315–326; physical 341–352",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 24, printed pp. 316, 320; physical PDF pp. 342, 346; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 25: Pipelines; printed 327–338; physical 353–364",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 25, printed pp. 335; physical PDF pp. 361; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 26: Integrity; printed 339–368; physical 365–394",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 26, printed pp. 344, 349, 350; physical PDF pp. 370, 375, 376; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 27: Launch; printed 369–390; physical 395–416",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 27, printed pp. 375, 380; physical PDF pp. 401, 406; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 28: Training; printed 391–406; physical 417–432",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 29: Interrupts; printed 407–416; physical 433–442",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 30: Operational overload; printed 417–424; physical 443–450",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 31: Collaboration; printed 425–440; physical 451–466",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 32: Readiness; printed 441–458; physical 467–484",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 32, printed pp. 445, 446, 448; physical PDF pp. 471, 472, 474; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 33: Other industries; printed 459–472; physical 485–498",
+      "status": "partial",
+      "notes": "Selected excerpt review: Chapter 33, printed pp. 462; physical PDF pp. 488; remaining pages not semantically reviewed."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Chapter 34: Conclusion; printed 473–476; physical 499–502",
+      "status": "parsed",
+      "notes": "Native text inventory only; no semantic card extracted."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Appendices A–F, printed 477–500; physical 503–526",
+      "status": "parsed",
+      "notes": "Native text inventory only; not converted into cards."
+    },
+    {
+      "source_id": "SRE2016",
+      "locator": "Front matter, bibliography and index; physical 1–28 and 527–550",
+      "status": "parsed",
+      "notes": "Edition and contents checked; other material not semantically reviewed."
+    }
+  ]
+}

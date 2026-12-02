@@ -1,0 +1,929 @@
+{
+  "sources": [
+    {
+      "id": "SRE2016",
+      "title": "Site Reliability Engineering: How Google Runs Production Systems",
+      "edition": "First edition, April 2016; O’Reilly; ISBN 9781491929124",
+      "sha256": "d17e1c4f40160aa65bc5a829262623e750b639facc5af2db143fce5f85d10406"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E01",
+      "source_id": "SRE2016",
+      "chapter": "3",
+      "locator": "Chapter 3, printed pp. 26, 27, 34, 35; physical PDF pp. 52, 53, 60, 61",
+      "status": "candidate",
+      "summary": "Reliability has a cost; a negotiated objective sets the allowed service failure fraction.",
+      "keywords": [
+        "Error budget"
+      ]
+    },
+    {
+      "id": "E02",
+      "source_id": "SRE2016",
+      "chapter": "4",
+      "locator": "Chapter 4, printed pp. 38, 39, 40, 43; physical PDF pp. 64, 65, 66, 69",
+      "status": "candidate",
+      "summary": "Measurement, target and agreement with explicit consequences are separate; tail latency may matter more than mean.",
+      "keywords": [
+        "SLI / SLO / SLA"
+      ]
+    },
+    {
+      "id": "E03",
+      "source_id": "SRE2016",
+      "chapter": "5",
+      "locator": "Chapter 5, printed pp. 50; physical PDF pp. 76",
+      "status": "candidate",
+      "summary": "Recurring manual work may indicate a design defect even if current handling requires judgment.",
+      "keywords": [
+        "Toil reduction"
+      ]
+    },
+    {
+      "id": "E04",
+      "source_id": "SRE2016",
+      "chapter": "6",
+      "locator": "Chapter 6, printed pp. 59, 60; physical PDF pp. 85, 86",
+      "status": "candidate",
+      "summary": "Observe latency, traffic, errors and resource saturation; separate symptom from internal cause.",
+      "keywords": [
+        "Four golden signals"
+      ]
+    },
+    {
+      "id": "E05",
+      "source_id": "SRE2016",
+      "chapter": "8",
+      "locator": "Chapter 8, printed pp. 90; physical PDF pp. 116",
+      "status": "candidate",
+      "summary": "Automated, reproducible build and deployment supports consistent releases.",
+      "keywords": [
+        "Release engineering"
+      ]
+    },
+    {
+      "id": "E06",
+      "source_id": "SRE2016",
+      "chapter": "12",
+      "locator": "Chapter 12, printed pp. 134, 135; physical PDF pp. 160, 161",
+      "status": "candidate",
+      "summary": "Troubleshooting cycles from observation to candidate explanations to discriminating tests; Figure 12-1 shows feedback to examination and triage.",
+      "keywords": [
+        "Hypothesis-driven diagnosis"
+      ]
+    },
+    {
+      "id": "E07",
+      "source_id": "SRE2016",
+      "chapter": "14",
+      "locator": "Chapter 14, printed pp. 163, 164; physical PDF pp. 189, 190",
+      "status": "candidate",
+      "summary": "Separate coordination, operations, planning and communications; maintain one recognized coordination location.",
+      "keywords": [
+        "Incident command"
+      ]
+    },
+    {
+      "id": "E08",
+      "source_id": "SRE2016",
+      "chapter": "15",
+      "locator": "Chapter 15, printed pp. 169, 170; physical PDF pp. 195, 196",
+      "status": "candidate",
+      "summary": "Significant incidents deserve a structured learning process to prevent recurrence.",
+      "keywords": [
+        "Blameless postmortem"
+      ]
+    },
+    {
+      "id": "E09",
+      "source_id": "SRE2016",
+      "chapter": "17",
+      "locator": "Chapter 17, printed pp. 185, 186; physical PDF pp. 211, 212",
+      "status": "candidate",
+      "summary": "Offline unit/integration tests and production-oriented tests answer different questions.",
+      "keywords": [
+        "Reliability testing"
+      ]
+    },
+    {
+      "id": "E10",
+      "source_id": "SRE2016",
+      "chapter": "21",
+      "locator": "Chapter 21, printed pp. 248; physical PDF pp. 274",
+      "status": "candidate",
+      "summary": "Different requests can consume very different resources; throughput alone can misrepresent capacity.",
+      "keywords": [
+        "Capacity by resource demand"
+      ]
+    },
+    {
+      "id": "E11",
+      "source_id": "SRE2016",
+      "chapter": "22",
+      "locator": "Chapter 22, printed pp. 265, 270, 271; physical PDF pp. 291, 296, 297",
+      "status": "candidate",
+      "summary": "Retries can amplify overload across layers; jitter, limits and error classification reduce amplification.",
+      "keywords": [
+        "Bounded retries"
+      ]
+    },
+    {
+      "id": "E12",
+      "source_id": "SRE2016",
+      "chapter": "23",
+      "locator": "Chapter 23, printed pp. 288, 289; physical PDF pp. 314, 315",
+      "status": "candidate",
+      "summary": "Partitions and ambiguous liveness can cause inconsistent ownership; preserving consistency can cost availability.",
+      "keywords": [
+        "Coordination failure"
+      ]
+    },
+    {
+      "id": "E13",
+      "source_id": "SRE2016",
+      "chapter": "24",
+      "locator": "Chapter 24, printed pp. 316, 320; physical PDF pp. 342, 346",
+      "status": "candidate",
+      "summary": "Repeated launch is safe for some jobs and unsafe for others; the illustrated distributed cron design uses consensus and one launch leader.",
+      "keywords": [
+        "Idempotent scheduling"
+      ]
+    },
+    {
+      "id": "E14",
+      "source_id": "SRE2016",
+      "chapter": "25",
+      "locator": "Chapter 25, printed pp. 335; physical PDF pp. 361",
+      "status": "candidate",
+      "summary": "Pipeline tasks can be organized as stages; control activities include snapshotting and rollback.",
+      "keywords": [
+        "Pipeline stage control"
+      ]
+    },
+    {
+      "id": "E15",
+      "source_id": "SRE2016",
+      "chapter": "26",
+      "locator": "Chapter 26, printed pp. 344, 349, 350; physical PDF pp. 370, 375, 376",
+      "status": "candidate",
+      "summary": "Backup mechanisms can fail too; layered recovery and consistent restore semantics matter.",
+      "keywords": [
+        "Data integrity"
+      ]
+    },
+    {
+      "id": "E16",
+      "source_id": "SRE2016",
+      "chapter": "27",
+      "locator": "Chapter 27, printed pp. 375, 380; physical PDF pp. 401, 406",
+      "status": "candidate",
+      "summary": "A launch checklist should adapt to service risks and include owners, sequencing and contingency actions.",
+      "keywords": [
+        "Safe launch"
+      ]
+    },
+    {
+      "id": "E17",
+      "source_id": "SRE2016",
+      "chapter": "32",
+      "locator": "Chapter 32, printed pp. 445, 446, 448; physical PDF pp. 471, 472, 474",
+      "status": "candidate",
+      "summary": "Production responsibility transfer follows review, remediation and operational readiness; early engagement reduces late rework.",
+      "keywords": [
+        "Production readiness review"
+      ]
+    },
+    {
+      "id": "E18",
+      "source_id": "SRE2016",
+      "chapter": "33",
+      "locator": "Chapter 33, printed pp. 462; physical PDF pp. 488",
+      "status": "candidate",
+      "summary": "Controlled exercises can reveal unexpected behavior and weak recovery paths.",
+      "keywords": [
+        "Preparedness"
+      ]
+    },
+    {
+      "id": "EF01",
+      "source_id": "SRE2016",
+      "chapter": "3",
+      "locator": "Chapter 3, printed pp. 27; physical PDF pp. 53",
+      "status": "candidate",
+      "summary": "Time availability"
+    },
+    {
+      "id": "EF02",
+      "source_id": "SRE2016",
+      "chapter": "4",
+      "locator": "Chapter 4, printed pp. 38; physical PDF pp. 64",
+      "status": "candidate",
+      "summary": "Request yield"
+    },
+    {
+      "id": "EF03",
+      "source_id": "SRE2016",
+      "chapter": "3",
+      "locator": "Chapter 3, printed pp. 35; physical PDF pp. 61",
+      "status": "candidate",
+      "summary": "Error budget fraction"
+    },
+    {
+      "id": "EF04",
+      "source_id": "SRE2016",
+      "chapter": "3",
+      "locator": "Chapter 3, printed pp. 35; physical PDF pp. 61",
+      "status": "candidate",
+      "summary": "Budget consumption"
+    },
+    {
+      "id": "EF05",
+      "source_id": "SRE2016",
+      "chapter": "22",
+      "locator": "Chapter 22, printed pp. 270, 271; physical PDF pp. 296, 297",
+      "status": "candidate",
+      "summary": "Retry amplification upper bound"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "C01",
+      "type": "concept",
+      "title": "Error budget",
+      "status": "candidate",
+      "evidence_ids": [
+        "E01"
+      ]
+    },
+    {
+      "id": "R01",
+      "type": "rule",
+      "title": "Error budget advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E01"
+      ]
+    },
+    {
+      "id": "C02",
+      "type": "concept",
+      "title": "SLI / SLO / SLA",
+      "status": "candidate",
+      "evidence_ids": [
+        "E02"
+      ]
+    },
+    {
+      "id": "R02",
+      "type": "rule",
+      "title": "SLI / SLO / SLA advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E02"
+      ]
+    },
+    {
+      "id": "C03",
+      "type": "concept",
+      "title": "Toil reduction",
+      "status": "candidate",
+      "evidence_ids": [
+        "E03"
+      ]
+    },
+    {
+      "id": "R03",
+      "type": "rule",
+      "title": "Toil reduction advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E03"
+      ]
+    },
+    {
+      "id": "C04",
+      "type": "concept",
+      "title": "Four golden signals",
+      "status": "candidate",
+      "evidence_ids": [
+        "E04"
+      ]
+    },
+    {
+      "id": "R04",
+      "type": "rule",
+      "title": "Four golden signals advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E04"
+      ]
+    },
+    {
+      "id": "C05",
+      "type": "concept",
+      "title": "Release engineering",
+      "status": "candidate",
+      "evidence_ids": [
+        "E05"
+      ]
+    },
+    {
+      "id": "R05",
+      "type": "rule",
+      "title": "Release engineering advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E05"
+      ]
+    },
+    {
+      "id": "C06",
+      "type": "concept",
+      "title": "Hypothesis-driven diagnosis",
+      "status": "candidate",
+      "evidence_ids": [
+        "E06"
+      ]
+    },
+    {
+      "id": "R06",
+      "type": "rule",
+      "title": "Hypothesis-driven diagnosis advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E06"
+      ]
+    },
+    {
+      "id": "C07",
+      "type": "concept",
+      "title": "Incident command",
+      "status": "candidate",
+      "evidence_ids": [
+        "E07"
+      ]
+    },
+    {
+      "id": "R07",
+      "type": "rule",
+      "title": "Incident command advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E07"
+      ]
+    },
+    {
+      "id": "C08",
+      "type": "concept",
+      "title": "Blameless postmortem",
+      "status": "candidate",
+      "evidence_ids": [
+        "E08"
+      ]
+    },
+    {
+      "id": "R08",
+      "type": "rule",
+      "title": "Blameless postmortem advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E08"
+      ]
+    },
+    {
+      "id": "C09",
+      "type": "concept",
+      "title": "Reliability testing",
+      "status": "candidate",
+      "evidence_ids": [
+        "E09"
+      ]
+    },
+    {
+      "id": "R09",
+      "type": "rule",
+      "title": "Reliability testing advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E09"
+      ]
+    },
+    {
+      "id": "C10",
+      "type": "concept",
+      "title": "Capacity by resource demand",
+      "status": "candidate",
+      "evidence_ids": [
+        "E10"
+      ]
+    },
+    {
+      "id": "R10",
+      "type": "rule",
+      "title": "Capacity by resource demand advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E10"
+      ]
+    },
+    {
+      "id": "C11",
+      "type": "concept",
+      "title": "Bounded retries",
+      "status": "candidate",
+      "evidence_ids": [
+        "E11"
+      ]
+    },
+    {
+      "id": "R11",
+      "type": "rule",
+      "title": "Bounded retries advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E11"
+      ]
+    },
+    {
+      "id": "C12",
+      "type": "concept",
+      "title": "Coordination failure",
+      "status": "candidate",
+      "evidence_ids": [
+        "E12"
+      ]
+    },
+    {
+      "id": "R12",
+      "type": "rule",
+      "title": "Coordination failure advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E12"
+      ]
+    },
+    {
+      "id": "C13",
+      "type": "concept",
+      "title": "Idempotent scheduling",
+      "status": "candidate",
+      "evidence_ids": [
+        "E13"
+      ]
+    },
+    {
+      "id": "R13",
+      "type": "rule",
+      "title": "Idempotent scheduling advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E13"
+      ]
+    },
+    {
+      "id": "C14",
+      "type": "concept",
+      "title": "Pipeline stage control",
+      "status": "candidate",
+      "evidence_ids": [
+        "E14"
+      ]
+    },
+    {
+      "id": "R14",
+      "type": "rule",
+      "title": "Pipeline stage control advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E14"
+      ]
+    },
+    {
+      "id": "C15",
+      "type": "concept",
+      "title": "Data integrity",
+      "status": "candidate",
+      "evidence_ids": [
+        "E15"
+      ]
+    },
+    {
+      "id": "R15",
+      "type": "rule",
+      "title": "Data integrity advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E15"
+      ]
+    },
+    {
+      "id": "C16",
+      "type": "concept",
+      "title": "Safe launch",
+      "status": "candidate",
+      "evidence_ids": [
+        "E16"
+      ]
+    },
+    {
+      "id": "R16",
+      "type": "rule",
+      "title": "Safe launch advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E16"
+      ]
+    },
+    {
+      "id": "C17",
+      "type": "concept",
+      "title": "Production readiness review",
+      "status": "candidate",
+      "evidence_ids": [
+        "E17"
+      ]
+    },
+    {
+      "id": "R17",
+      "type": "rule",
+      "title": "Production readiness review advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E17"
+      ]
+    },
+    {
+      "id": "C18",
+      "type": "concept",
+      "title": "Preparedness",
+      "status": "candidate",
+      "evidence_ids": [
+        "E18"
+      ]
+    },
+    {
+      "id": "R18",
+      "type": "rule",
+      "title": "Preparedness advisory rule",
+      "status": "candidate",
+      "evidence_ids": [
+        "E18"
+      ]
+    },
+    {
+      "id": "F01",
+      "type": "formula",
+      "title": "Time availability",
+      "status": "candidate",
+      "evidence_ids": [
+        "EF01"
+      ]
+    },
+    {
+      "id": "F02",
+      "type": "formula",
+      "title": "Request yield",
+      "status": "candidate",
+      "evidence_ids": [
+        "EF02"
+      ]
+    },
+    {
+      "id": "F03",
+      "type": "formula",
+      "title": "Error budget fraction",
+      "status": "candidate",
+      "evidence_ids": [
+        "EF03"
+      ]
+    },
+    {
+      "id": "F04",
+      "type": "formula",
+      "title": "Budget consumption",
+      "status": "candidate",
+      "evidence_ids": [
+        "EF04"
+      ]
+    },
+    {
+      "id": "F05",
+      "type": "formula",
+      "title": "Retry amplification upper bound",
+      "status": "candidate",
+      "evidence_ids": [
+        "EF05"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "G01",
+      "from": "R01",
+      "to": "C01",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E01"
+      ]
+    },
+    {
+      "id": "G02",
+      "from": "R02",
+      "to": "C02",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E02"
+      ]
+    },
+    {
+      "id": "G03",
+      "from": "R03",
+      "to": "C03",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E03"
+      ]
+    },
+    {
+      "id": "G04",
+      "from": "R04",
+      "to": "C04",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E04"
+      ]
+    },
+    {
+      "id": "G05",
+      "from": "R05",
+      "to": "C05",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E05"
+      ]
+    },
+    {
+      "id": "G06",
+      "from": "R06",
+      "to": "C06",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E06"
+      ]
+    },
+    {
+      "id": "G07",
+      "from": "R07",
+      "to": "C07",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E07"
+      ]
+    },
+    {
+      "id": "G08",
+      "from": "R08",
+      "to": "C08",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E08"
+      ]
+    },
+    {
+      "id": "G09",
+      "from": "R09",
+      "to": "C09",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E09"
+      ]
+    },
+    {
+      "id": "G10",
+      "from": "R10",
+      "to": "C10",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E10"
+      ]
+    },
+    {
+      "id": "G11",
+      "from": "R11",
+      "to": "C11",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E11"
+      ]
+    },
+    {
+      "id": "G12",
+      "from": "R12",
+      "to": "C12",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E12"
+      ]
+    },
+    {
+      "id": "G13",
+      "from": "R13",
+      "to": "C13",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E13"
+      ]
+    },
+    {
+      "id": "G14",
+      "from": "R14",
+      "to": "C14",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E14"
+      ]
+    },
+    {
+      "id": "G15",
+      "from": "R15",
+      "to": "C15",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E15"
+      ]
+    },
+    {
+      "id": "G16",
+      "from": "R16",
+      "to": "C16",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E16"
+      ]
+    },
+    {
+      "id": "G17",
+      "from": "R17",
+      "to": "C17",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E17"
+      ]
+    },
+    {
+      "id": "G18",
+      "from": "R18",
+      "to": "C18",
+      "type": "derived_from",
+      "scope": "Advisory adaptation, not independently reviewed",
+      "status": "candidate",
+      "evidence_ids": [
+        "E18"
+      ]
+    },
+    {
+      "id": "X01",
+      "from": "C02",
+      "to": "C01",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E02",
+        "E01"
+      ]
+    },
+    {
+      "id": "X02",
+      "from": "C04",
+      "to": "C06",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E04",
+        "E06"
+      ]
+    },
+    {
+      "id": "X03",
+      "from": "C06",
+      "to": "C08",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "X04",
+      "from": "C10",
+      "to": "C11",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "id": "X05",
+      "from": "C12",
+      "to": "C13",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E12",
+        "E13"
+      ]
+    },
+    {
+      "id": "X06",
+      "from": "C13",
+      "to": "C14",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ]
+    },
+    {
+      "id": "X07",
+      "from": "C14",
+      "to": "C15",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E14",
+        "E15"
+      ]
+    },
+    {
+      "id": "X08",
+      "from": "C09",
+      "to": "C17",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E09",
+        "E17"
+      ]
+    },
+    {
+      "id": "X09",
+      "from": "C16",
+      "to": "C17",
+      "type": "related_to",
+      "scope": "Cross-topic retrieval suggestion, not logical implication",
+      "status": "candidate",
+      "evidence_ids": [
+        "E16",
+        "E17"
+      ]
+    }
+  ]
+}
